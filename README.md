@@ -32,6 +32,8 @@ Gib dem Projekt einen Namen, zum Beispiel **Tanzabend im Mai**, und klicke auf *
 
 ## Lieder bearbeiten
 
+In einem neuen Projekt läuft jedes Lied zunächst in voller Länge und ohne Ausblendung. Falls Musikhelfer fragt, ob du frühere Einstellungen übernehmen möchtest, wähle dafür „Nein“. Bereits gespeicherte Projekte behalten ihre Einstellungen.
+
 Klicke in der Liste auf den **Liednamen**. Oben siehst du die Tonkurve dieses Lieds. Die Kästchen links sind für die Mehrfachauswahl.
 
 ### Das Ende mit der Maus einstellen
