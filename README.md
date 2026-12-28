@@ -17,6 +17,21 @@ Für Windows 10 und 11 (64 Bit) mit .NET Framework 4.8. Für Download und Update
 
 Die Installationsdatei ist nicht digital signiert. Windows kann deshalb einen unbekannten Herausgeber anzeigen. Auf der [Versionsseite](https://github.com/SirJonasM/Musikhelfer-Downloads/releases/latest) findest du die aktuelle Versionsnummer und die Prüfsumme der Datei.
 
+### Welche Version brauche ich?
+
+- **Musikhelfer** ist die normale Version für das Bearbeiten von Musik. Sie enthält keinen MCP-Server.
+- **[Musikhelfer MCP herunterladen](https://github.com/SirJonasM/Musikhelfer-Downloads/releases/latest/download/Musikhelfer-MCP-Setup.exe)** ist die optionale Version für die Verbindung mit einem KI-Assistenten. Öffne dafür **Musikhelfer-MCP-Setup.exe**.
+
+Du kannst beide Versionen installieren. Sie verwenden dieselben Musikprojekte. Schließe eine Version, bevor du die andere öffnest. Über **Updates** erhältst du jeweils die passende Ausgabe.
+
+### MCP einschalten
+
+Starte **Musikhelfer MCP** und öffne das gewünschte Projekt. Klicke unten auf **MCP: Aus**. Wähle **Nur lesen** für die Liedliste und die letzten Einträge im Speicherprotokoll. Wähle **Bearbeiten** nur, wenn der Assistent auch Titel ändern, Musik abspielen und MP3s oder PDFs im Projekt ersetzen darf. Die Freigabe gilt für Programme unter deinem Windows-Konto. Das Protokoll kann Dateipfade enthalten.
+
+Verbinde danach den MCP-Client. Mit **Aus** oder beim Schließen endet die Verbindung. Beim nächsten Start ist MCP wieder aus. Bereits begonnene Exporte können fertiggestellt werden.
+
+Für die Einrichtung findest du **MCP.txt** und **Musikhelfer-Bridge.exe** im Installationsordner `%LOCALAPPDATA%\Programs\Musikhelfer-MCP`. Die Brücke verwendet stdio. Sie startet Musikhelfer nicht. Es kann jeweils ein Client verbunden sein.
+
 ## Erstes Projekt
 
 Wähle oben im Programm eine der beiden Musikquellen.
