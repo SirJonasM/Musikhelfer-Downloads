@@ -32,26 +32,47 @@ Gib dem Projekt einen Namen, zum Beispiel **Tanzabend im Mai**, und klicke auf *
 
 ## Lieder bearbeiten
 
-Wähle links ein Lied. Rechts stellst du die Zeiten und das Tempo ein.
+Klicke in der Liste auf den **Liednamen**. Oben siehst du die Tonkurve dieses Lieds. Die Kästchen links sind für die Mehrfachauswahl.
 
-### Beispiel für ein Lied von 2 Minuten und 10 Sekunden
+### Das Ende mit der Maus einstellen
+
+- **Grün** ist der Teil, der in normaler Lautstärke bleibt.
+- **Orange** markiert den Beginn des Ausblendens. Ziehe den oberen Griff, um die Blende länger oder kürzer zu machen. Das Ende bleibt stehen.
+- **Rot** markiert das Liedende. Ziehe den unteren Griff. Die orange Markierung wandert mit, damit die Blende gleich lang bleibt, soweit Platz ist.
+- **Grau** zeigt den Teil, der beim Speichern wegfällt. Du kannst ihn trotzdem anhören.
+
+Klicke zum Anhören an die gewünschte Stelle in der Tonkurve. Eine mitlaufende Linie zeigt die Abspielposition. **Ende anhören** spielt die letzten Sekunden einschließlich der Blende, **Original** einen Ausschnitt zum Vergleich. Mit **Stopp** hältst du die Wiedergabe an.
+
+Mit **+** und **−** vergrößerst oder verkleinerst du den Ausschnitt am Liedende. Mit dem Mausrad zoomst du an der Stelle unter dem Mauszeiger. Ziehe die vergrößerte Kurve seitlich, um den Ausschnitt zu verschieben. **Gesamt** zeigt wieder das ganze Lied.
+
+### Beispiel für 2 Minuten und 10 Sekunden
 
 | Einstellung | Eingabe |
 | --- | --- |
-| Höchstdauer | 2 Minuten und 10 Sekunden |
-| Ausblenden | 10 Sekunden |
-| Tempo ändern | 0 % |
+| Liedende | 02:10,000 |
+| Ausblenddauer | 00:10,000 |
+| Ausblenden ab | Ergibt sich automatisch als 02:00,000 |
+| Tempo (%) | 0 |
 
-Das Lied spielt zwei Minuten lang in normaler Lautstärke. Danach wird es zehn Sekunden lang leiser und endet bei **2:10**. Klicke auf **Ende anhören**, um den Übergang zu prüfen. Mit **Original** hörst du einen Ausschnitt zum Vergleich. **Stopp** beendet die Hörprobe.
+Tippe einen Wert ein und drücke die Eingabetaste. Es reichen auch Sekunden, zum Beispiel **130,5** für 2 Minuten und 10,5 Sekunden. Die Felder und die beiden Griffe passen sich aneinander an. Mit den Pfeiltasten änderst du die Zeit um eine Sekunde, mit Umschalt um eine Zehntelsekunde und mit Strg um eine Millisekunde.
 
-- **Tempo** – Bei 0 % bleibt die Geschwindigkeit gleich. +10 % macht das Lied schneller, −10 % langsamer. Die Tonhöhe bleibt weitgehend erhalten.
-- **Kurze Lieder** – Endet das Lied beim gewählten Tempo vor der Höchstdauer, spielt es bis zum eigenen Ende ohne zusätzliches Ausblenden.
-- **Mehrere Lieder** – Wenn alle dieselben Einstellungen bekommen sollen, klicke auf **Zeiten und Tempo für alle übernehmen**. Passe danach einzelne Lieder an. Die Schaltfläche ersetzt zuvor eingestellte Einzelzeiten und Tempi.
-- **Reihenfolge** – Ziehe ein Lied mit gedrückter linker Maustaste an seinen Platz oder benutze **Hoch** und **Runter**.
+Bei **0 %** bleibt die Geschwindigkeit gleich. **+10 %** macht das Lied schneller, **−10 %** langsamer. Die Tonhöhe bleibt weitgehend erhalten. Die Zeiten beziehen sich auf das geänderte Tempo. Wenn das Lied früher endet als eingestellt, läuft es ohne zusätzliche Blende bis zum eigenen Ende. Ziehe die rote Linie nach links, wenn es vorher ausblenden soll.
+
+### Mehrere Lieder gleichzeitig bearbeiten
+
+1. Klicke auf den Namen des Lieds, dessen Einstellungen du verwenden möchtest. Stelle Zeiten und Tempo ein.
+2. Setze links Häkchen bei den Liedern, die diese Einstellungen bekommen sollen. **Alle auswählen** markiert die gesamte Liste. Das angezeigte Lied bleibt die Vorlage.
+3. Wähle unter der Liste, was übernommen wird. Für eine gemeinsame Länge mit individuellen Geschwindigkeiten markiere **Ende** und **Blende** und lass **Tempo** frei.
+4. Klicke auf **Auf Auswahl anwenden** und bestätige. Wenn eine Blende nicht in die gewünschte Spielzeit passt, wird dieses Lied übersprungen.
+5. Mit **Auswahl speichern** erzeugst du die fertigen MP3s für die angekreuzten Lieder. **Auswahl aufheben** entfernt die Häkchen.
+
+**Rückgängig** nimmt die letzte Zeit- oder Tempoänderung, eine Übertragung oder eine Verschiebung zurück. Schon gespeicherte MP3s ändern sich erst, wenn du sie erneut speicherst.
+
+Um die Reihenfolge zu ändern, ziehe einen Liednamen mit gedrückter linker Maustaste an den gewünschten Platz oder benutze **Hoch** und **Runter**.
 
 ### Titel und Tanzangaben
 
-Unter der Liedliste kannst du die Angaben für das ausgewählte Lied ändern oder leeren.
+Rechts neben der Liedliste kannst du die Angaben für das ausgewählte Lied ändern oder leeren.
 
 | Feld | Übernahme aus iTunes | Beispiel |
 | --- | --- | --- |
@@ -66,6 +87,7 @@ Tippe einen eigenen Begriff ein oder wähle über den Pfeil einen bereits verwen
 **Das Projekt merkt sich deine Einstellungen automatisch.** Zum Erstellen der fertigen Musikdateien ist ein zusätzlicher Klick nötig.
 
 - **Lied speichern** erstellt oder ersetzt die bearbeitete MP3 des ausgewählten Liedes.
+- **Auswahl speichern** aktualisiert die MP3s mit Häkchen.
 - **Alle speichern** erstellt oder aktualisiert die gesamte Liste. Die Nummern in den Dateinamen entsprechen der Reihenfolge im Projekt.
 - **Zum Ordner** öffnet den Projektordner. Die fertige Musik liegt unter **Bearbeitet**.
 
@@ -88,7 +110,7 @@ Musik
 
 **Für eine Sicherung** kopiere den gesamten Projektordner einschließlich **Original** und **Projekt.xml**. Benenne die Dateien im Projekt bitte nicht von Hand um.
 
-Beim nächsten Start öffnet Musikhelfer das zuletzt bearbeitete Projekt wieder. Für ein anderes Projekt klicke auf **Projekt öffnen** und wähle dessen **Projekt.xml** aus.
+Beim nächsten Start öffnet Musikhelfer das zuletzt bearbeitete Projekt mit der bisherigen Auswahl. Projekte aus Version 3 kannst du direkt öffnen. Verwende danach Version 4 oder neuer, damit Millisekunden und Häkchen erhalten bleiben. Für ein anderes Projekt klicke auf **Projekt öffnen** und wähle dessen **Projekt.xml** aus.
 
 ## Drucken
 
