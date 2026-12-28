@@ -41,7 +41,19 @@ Klicke in der Liste auf den **Liednamen**. Oben siehst du die Tonkurve dieses Li
 - **Rot** markiert das Liedende. Ziehe den unteren Griff. Die orange Markierung wandert mit, damit die Blende gleich lang bleibt, soweit Platz ist.
 - **Grau** zeigt den Teil, der beim Speichern wegfällt. Du kannst ihn trotzdem anhören.
 
-Klicke zum Anhören an die gewünschte Stelle in der Tonkurve. Eine mitlaufende Linie zeigt die Abspielposition. **Ende anhören** spielt die letzten Sekunden einschließlich der Blende, **Original** einen Ausschnitt zum Vergleich. Mit **Stopp** hältst du die Wiedergabe an.
+### Nach Gehör schneiden
+
+1. Drücke **Start** oder klicke in die Tonkurve. Der dunkle Strich zeigt, wo du gerade bist.
+2. Drücke **Pause**, sobald das Lied enden soll. Der Strich bleibt stehen. Klicke bei Bedarf etwas weiter links oder rechts in die Kurve. Während der Pause bleibt es dabei still.
+3. Klicke auf **Hier beenden**. Die rote Linie springt an den Strich. Die Blende bleibt so lang wie vorher, sofern genug Platz ist.
+4. Klicke etwas früher in die Kurve und dann auf **Blende hier beginnen**. Die orange Linie rückt an diese Stelle. Das geht vor dem roten Ende, wenn dieses im Lied liegt.
+5. Drücke **Ende anhören**. Mit **Wiederholen** hörst du den Schluss mehrmals. **Stopp** setzt den Strich an den Anfang.
+
+**Weiter** spielt ab der pausierten Stelle. Mit **−5 s** und **+5 s** springst du fünf Sekunden. Du kannst den dunklen Strich auch mit der Maus ziehen. **Schnittbereich** vergrößert die Stelle rund um die Blende.
+
+Der Knopf **Bearbeitet → Original** wechselt zum vollständigen Lied im ursprünglichen Tempo. Klicke auf **Original → Bearbeitet**, um zurückzuwechseln. Beim ersten Vergleich kann das Laden kurz dauern. Die Zeit in der Kurve bezieht sich immer auf die bearbeitete Fassung. **Ende anhören** wechselt ebenfalls zur Bearbeitung. Ein Klick im grauen Bereich lässt dich den abgeschnittenen Teil prüfen.
+
+**Tastatur** – Außerhalb der Eingabefelder startet und pausiert die Leertaste. Die Pfeiltasten links und rechts springen eine Sekunde, mit Umschalt fünf Sekunden. **B** setzt den Blendenbeginn, **E** das Ende. **Strg + Z** macht die letzte Änderung rückgängig.
 
 Mit **+** und **−** vergrößerst oder verkleinerst du den Ausschnitt am Liedende. Mit dem Mausrad zoomst du an der Stelle unter dem Mauszeiger. Ziehe die vergrößerte Kurve seitlich, um den Ausschnitt zu verschieben. **Gesamt** zeigt wieder das ganze Lied.
 
