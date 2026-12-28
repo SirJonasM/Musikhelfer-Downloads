@@ -149,6 +149,8 @@ Du musst die vorherige Version nicht deinstallieren. Deine Projekte bleiben erha
 
 ## Hilfe
 
+Wenn das Speichern nicht klappt, klicke unten rechts auf „Protokoll“. Die neuesten Einträge stehen ganz unten. Suche nach „FEHLER“. Dort siehst du, bei welchem Lied und bei welchem Schritt das Problem aufgetreten ist. Das Protokoll bleibt auf deinem Computer. Es enthält Dateinamen und Ordnerpfade. Prüfe diese Angaben, bevor du einen Ausschnitt weitergibst.
+
 | Was passiert? | Was kannst du tun? |
 | --- | --- |
 | Die iTunes-Liste fehlt. | Prüfe in iTunes, ob die XML-Datei der Mediathek für andere Programme freigegeben ist. Wähle bei Nachfrage die Datei **iTunes Music Library.xml**. Die zugehörigen Musikdateien müssen auf dem Computer verfügbar sein. |
