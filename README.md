@@ -30,6 +30,10 @@ Gib dem Projekt einen Namen, zum Beispiel **Tanzabend im Mai**, und klicke auf *
 
 > Wenn du ein bestehendes Projekt fortsetzen möchtest, benutze **Projekt öffnen**. Ein erneuter Import legt ein weiteres Projekt an.
 
+## Farben ändern
+
+Unten rechts kannst du über „Farben“ zwischen Petrol, Blau und Beere wählen. Die Farbe ändert sich sofort und bleibt beim nächsten Start erhalten. Die orange Linie zeigt immer den Beginn der Blende, die rote das Liedende.
+
 ## Lieder bearbeiten
 
 In einem neuen Projekt läuft jedes Lied zunächst in voller Länge und ohne Ausblendung. Falls Musikhelfer fragt, ob du frühere Einstellungen übernehmen möchtest, wähle dafür „Nein“. Bereits gespeicherte Projekte behalten ihre Einstellungen.
